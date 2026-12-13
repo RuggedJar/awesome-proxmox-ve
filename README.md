@@ -358,6 +358,7 @@
 - [Proxmox VM Capacity Planner](https://techfuelhq.com/tools/proxmox-capacity-planner/) - Browser calculator to size KVM VM and LXC counts from host RAM, CPU cores, vCPU overcommit, and ZFS ARC reserve.
 - [MemoryLimit](https://memorylimit.dev/proxmox/) - Browser calculator that sets a VM's memory and ballooning minimum from the guest's observed usage, with the method and sources documented.
 - [NoctHost cloud-init generator](https://nocthost.com/tools/cloud-init-generator) - Browser tool that writes #cloud-config user-data for Ubuntu and Debian VMs (sudo user with SSH key, root and password login off, updates, ufw, fail2ban, swap), usable as a cicustom user snippet.
+- [NAS / RAID / RAIDZ Calculator](https://gadgetfinder.org/nas-raid-calculator) - Usable space and fault tolerance for RAID 0/1/5/6/10 and ZFS RAIDZ pools.
 
 ---
 
